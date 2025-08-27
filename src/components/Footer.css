@@ -1,0 +1,19 @@
+.footer {
+  background: #1e293b; /* dark slate */
+  color: #e2e8f0;      /* light gray */
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.9rem;
+  margin-top: 40px; /* spacing from content */
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    font-size: 0.8rem;
+    padding: 12px 5px;
+  }
+}
